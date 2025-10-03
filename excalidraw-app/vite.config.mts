@@ -140,6 +140,8 @@ export default defineConfig(({ mode }) => {
         },
 
         workbox: {
+          // Increase the file size limit for precaching (default is 2 MB)
+          maximumFileSizeToCacheInBytes: 3 * 1024 * 1024, // 3 MB
           // don't precache fonts, locales and separate chunks
           globIgnores: [
             "fonts.css",
